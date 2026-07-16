@@ -1,0 +1,8 @@
+.env
+cache/.cache-*
+cache/upload_state.json
+backups/*.json
+logs/*.log
+__pycache__/
+*.pyc
+.venv/
